@@ -35,6 +35,7 @@
     "fastify": "^5.0.0",
     "fastify-plugin": "^5.0.0",
     "file-type": "^21.3.4",
+    "heic-decode": "^2.1.0",
     "nodemailer": "^7.0.13",
     "prisma": "^6.0.0",
     "sanitize-html": "^2.18.0",

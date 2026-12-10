@@ -59,7 +59,7 @@ const pages = computed(() => Math.max(1, Math.ceil(total.value / pageSize)));
       <div class="mt-3 flex flex-wrap items-center gap-3">
         <label class="btn btn-sm btn-navy cursor-pointer">
           Envoyer un nouveau fichier
-          <input type="file" class="hidden" :accept="type === 'image' ? 'image/jpeg,image/png,image/webp,image/gif' : 'application/pdf'" @change="upload" />
+          <input type="file" class="hidden" :accept="type === 'image' ? 'image/jpeg,image/png,image/webp,image/gif,image/heic,image/heif,image/avif,.heic,.heif,.avif' : 'application/pdf'" @change="upload" />
         </label>
         <input v-model.lazy="q" placeholder="Rechercher…" class="field !w-auto !py-1.5 text-sm" @change="page = 1; load()" />
       </div>

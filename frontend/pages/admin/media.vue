@@ -81,12 +81,12 @@ const size = (n: number) => (n > 1048576 ? (n / 1048576).toFixed(1) + ' Mo' : Ma
 <template>
   <div>
     <h1 class="font-serif text-3xl font-bold text-navy">Médiathèque</h1>
-    <p class="mt-1 text-sm text-slate-600">Images (JPG, PNG, WebP, GIF : redimensionnées et optimisées automatiquement) et PDF. 10 Mo maximum par fichier (4 Mo sur le site en ligne).</p>
+    <p class="mt-1 text-sm text-slate-600">Images (JPG, PNG, WebP, GIF, HEIC des iPhone, AVIF : converties et optimisées automatiquement) et PDF. 10 Mo maximum par fichier (4 Mo sur le site en ligne).</p>
 
     <div class="mt-4 flex flex-wrap items-center gap-3">
       <label class="btn btn-sm btn-navy cursor-pointer">
         {{ uploading ? 'Envoi…' : 'Ajouter des fichiers' }}
-        <input type="file" multiple accept="image/jpeg,image/png,image/webp,image/gif,application/pdf" class="hidden" :disabled="uploading" @change="upload" />
+        <input type="file" multiple accept="image/jpeg,image/png,image/webp,image/gif,image/heic,image/heif,image/avif,.heic,.heif,.avif,application/pdf" class="hidden" :disabled="uploading" @change="upload" />
       </label>
       <select v-model="type" class="field !w-auto text-sm" @change="page = 1">
         <option value="">Tous les types</option>
